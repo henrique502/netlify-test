@@ -7,7 +7,18 @@ Teste
 
 <hr><br>
 
-<form name="contact" netlify>
+<form
+  name="contact"
+    method="POST"
+   data-netlify-recaptcha="true"
+  data-netlify="true
+  netlify-honeypot="bot-field"
+>
+<p>
+   <label>
+      Don’t fill this out if you’re human: <input name="bot-field" type="text" />
+    </label>
+</p>
   <p>
     <label>Name <input type="text" name="name" /></label>
   </p>
